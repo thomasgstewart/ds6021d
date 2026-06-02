@@ -1,0 +1,15 @@
+Package: ds6021d
+Type: Package
+Title: DS 6021 Linear Prediction Models (Rcpp)
+Version: 0.1.0
+Author: Thomas Stewart [aut, cre]
+Maintainer: Thomas Stewart <thomas.stewart@virginia.edu>
+Description: Provides external_data() for generating synthetic datasets,
+    td (pre-generated training datasets), and m (OLS prediction functions)
+    for DS 6021.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports: Rcpp (>= 1.0.0)
+LinkingTo: Rcpp
+RoxygenNote: 7.3.2
